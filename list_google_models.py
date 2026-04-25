@@ -1,4 +1,5 @@
 """List available Google Gemini models."""
+# /// Usage: python list_google_models.py
 
 import httpx
 import asyncio
